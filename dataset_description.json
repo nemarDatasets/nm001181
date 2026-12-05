@@ -1,0 +1,21 @@
+{
+  "Name": "Replication Data for: Implicit semantic processing as revealed by RSA applied to EEG",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Weber, Vincent"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.7910/DVN/LF5LID",
+      "URL": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/LF5LID"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1016/j.isci.2024.111149",
+    "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/LF5LID"
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
