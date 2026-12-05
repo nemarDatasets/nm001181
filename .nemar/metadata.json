@@ -1,0 +1,74 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Weber, Vincent": {
+      "orcid": "0000-0002-4637-0088"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.7910/DVN/LF5LID",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.isci.2024.111149",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001181",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001181",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Replication Data for: Implicit semantic processing as revealed by RSA applied to EEG",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "17.93 GB (43 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "Raw EEG recordings from 14 participants in a study of implicit semantic processing using representational similarity analysis (RSA). The data were recorded with a Brain Products system at 1000 Hz across two tasks (clp and vd). This is a BIDS conversion of the Harvard Dataverse replication deposit. It is intended for use with the MATLAB analysis scripts hosted on OSF.",
+  "methods_description": "EEG was recorded in BrainVision format with a Brain Products amplifier at a sampling rate of 1000 Hz. Participants performed two tasks (clp and vd). Event markers are provided in events.tsv. Workstation paths and free-text comment blocks were removed from the headers during anonymisation.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "representational similarity analysis"
+    },
+    {
+      "term": "implicit semantic processing"
+    },
+    {
+      "term": "Semantics",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012660"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    }
+  ],
+  "source_hash": "58c02abbda66fd84a9aaf002737058cd3567ee9def320d709c2e8e161024d403"
+}
