@@ -1,18 +1,19 @@
 {
   "TaskName": "vd",
   "Manufacturer": "Brain Products",
-  "PowerLineFrequency": "n/a",
+  "PowerLineFrequency": 50,
   "SamplingFrequency": 1000.0,
   "SoftwareFilters": "n/a",
   "RecordingDuration": 5459.519,
   "RecordingType": "continuous",
-  "EEGReference": "n/a",
-  "EEGGround": "n/a",
+  "EEGReference": "Cz",
+  "EEGGround": "FPz",
   "EEGPlacementScheme": "based on the extended 10/20 system",
   "EEGChannelCount": 63,
   "EOGChannelCount": 0,
   "ECGChannelCount": 0,
   "EMGChannelCount": 0,
   "MiscChannelCount": 0,
-  "TriggerChannelCount": 0
+  "TriggerChannelCount": 0,
+  "ManufacturersModelName": "actiCHamp / actiCAP slim"
 }
