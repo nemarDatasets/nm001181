@@ -1,13 +1,16 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "Replication Data for: Implicit semantic processing as revealed by RSA applied to EEG",
-  "description": "Raw EEG recordings from 14 participants in a study of implicit semantic processing using representational similarity analysis (RSA). Two tasks (clp and vd) were recorded with a Brain Products system at 1000 Hz. This BIDS conversion is signal-identical to the Harvard Dataverse replication deposit and is intended for use with the MATLAB analysis scripts hosted on OSF.",
-  "methods_description": "EEG was recorded in BrainVision format with a Brain Products amplifier at a sampling rate of 1000 Hz during two tasks (clp and vd). Markers are provided in events.tsv. Headers and markers were anonymised without altering the signal data.",
+  "description": "Raw 63-channel scalp EEG recordings from 14 adult participants performing an explicit semantic categorization task (manmade vs natural) and a spatial localization task (left vs right) on 100 object images drawn from 10 semantic categories. The data support representational similarity analysis of implicit semantic processing. They are a BIDS conversion of the Harvard Dataverse replication release accompanying the iScience article. Note that the article analyzed 15 participants (of 19 recruited), whereas this dataset contains complete raw recordings for 14 participants.",
+  "methods_description": "EEG was recorded at 1000 Hz with a Brain Products actiCHamp system and actiCAP slim electrodes, referenced to Cz with ground at FPz. Two tasks (task-clp and task-vd) were recorded in BrainVision format at UniDistance Suisse. The files were organized into BIDS with identifying paths and impedance comments removed and marker timestamps anonymized.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
     "Weber, Vincent": {
+      "orcid": "0000-0002-4637-0088"
+    },
+    "Vincent Weber": {
       "orcid": "0000-0002-4637-0088"
     }
   },
@@ -19,15 +22,22 @@
       "term": "representational similarity analysis"
     },
     {
-      "term": "implicit semantic processing"
+      "term": "semantic processing"
     },
     {
-      "term": "Semantics",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012660"
+      "term": "object categorization"
     },
     {
-      "term": "replication data"
+      "term": "implicit processing"
+    },
+    {
+      "term": "semantic categorization"
+    },
+    {
+      "term": "spatial localization task"
+    },
+    {
+      "term": "visual object perception"
     }
   ],
   "related_identifiers": [
@@ -62,11 +72,13 @@
   ],
   "formats": [
     ".eeg",
+    ".html",
     ".json",
+    ".md",
     ".tsv",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "ea08f6b8528933ce6a8abb2ac4e1f1a18c4dffaefcbacdcbb8d2a12af64cc345"
+  "source_hash": "6e531a1e0315bcbc910903286dfac1c6f6d89e9318a0feadcf8a002ef986ec0b"
 }
