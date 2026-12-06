@@ -1,0 +1,26 @@
+{
+  "onset": {
+    "Description": "Event onset relative to start of recording",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Event duration",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Raw BrainVision marker type/description string from .vmrk",
+    "Levels": {
+      "New Segment/": "BrainVision Recorder segment start marker (initial recording start and start of second run)",
+      "Stimulus/S  1": "not documented upstream",
+      "Stimulus/S  2": "not documented upstream",
+      "Stimulus/S  4": "not documented upstream",
+      "Stimulus/S  8": "not documented upstream"
+    }
+  },
+  "value": {
+    "Description": "Sequential integer event ID assigned by MNE during BrainVision marker parsing (not hardware trigger code)"
+  },
+  "sample": {
+    "Description": "Zero-based sample index at 1000 Hz"
+  }
+}

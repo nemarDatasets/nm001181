@@ -1,0 +1,20 @@
+{
+  "TaskName": "semanticlocalization",
+  "Manufacturer": "Brain Products",
+  "PowerLineFrequency": 50,
+  "SamplingFrequency": 1000.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 5863.559,
+  "RecordingType": "continuous",
+  "EEGReference": "Cz",
+  "EEGGround": "FPz",
+  "EEGPlacementScheme": "based on the extended 10/20 system",
+  "EEGChannelCount": 63,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "ManufacturersModelName": "actiCHamp / actiCAP slim",
+  "TaskDescription": "Two counterbalanced 10-block visual word presentation runs (one spatial localization task run and one semantic categorization task run, separated by a second BrainVision New Segment marker at ~45-58 min)."
+}

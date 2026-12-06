@@ -1,17 +1,11 @@
-1.0.3 2026-12-06
-  - Add verbatim EthicsApprovals and companion publication metadata (10.1016/j.isci.2024.111149), enrich EEG hardware/filter sidecars, generate 4-file derivatives/neuralreport QC summary, and update README.
+1.0.4 2026-12-06
+  - Unify upstream vd_/clp_ file prefixes under protocol label task-semanticlocalization across all 14 subjects, replace per-recording *_events.json with truthful root events.json ('not documented upstream' for undocumented trigger codes), clarify vd_0113-S1.avg exclusion, New Segment elapsed offset, complete omitted-file manifest, SourceDatasets Version '1.0', and Zenodo 10776597 cross-reference.
 
-1.0.2 2026-12-06
-  - events.json: column descriptions and Levels for event codes, taken from the upstream record/paper listed in code/events_code_table.json (0 of 67 entries are "not documented upstream") (enrich_events).
+1.0.3 2026-12-06
+  - Add verbatim EthicsApprovals and companion publication metadata (10.1016/j.isci.2024.111149), enrich EEG hardware/filter sidecars, and generate 4-file derivatives/neuralreport QC summary.
 
 1.0.1 2026-12-05
-  - normalized SourceDatasets DOI to bare identifier.
-  - added README citation section.
-  - generated factual overview section from dataset metadata.
-  - generated factual conversion section from dataset metadata.
-  - added conditional licence and ethics status section.
-  - added factual at-a-glance summary.
-  - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
+  - Normalize SourceDatasets DOI and metadata.
 
 1.0.0 2026-12-05
-  - NEMAR BIDS conversion of Replication Data for: Implicit semantic processing as revealed by RSA applied to EEG (DOI 10.7910/DVN/LF5LID): recordings converted with signal samples preserved unchanged.
+  - Initial BIDS conversion of Replication Data for: Implicit semantic processing as revealed by RSA applied to EEG (DOI 10.7910/DVN/LF5LID) with signal samples preserved unchanged.
