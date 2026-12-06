@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "Replication Data for: Implicit semantic processing as revealed by RSA applied to EEG",
-  "description": "Raw 63-channel scalp EEG recordings from 14 adult participants performing an explicit semantic categorization task (manmade vs natural) and a spatial localization task (left vs right) on 100 object images drawn from 10 semantic categories. The data support representational similarity analysis of implicit semantic processing. They are a BIDS conversion of the Harvard Dataverse replication release accompanying the iScience article. Note that the article analyzed 15 participants (of 19 recruited), whereas this dataset contains complete raw recordings for 14 participants.",
-  "methods_description": "EEG was recorded at 1000 Hz with a Brain Products actiCHamp system and actiCAP slim electrodes, referenced to Cz with ground at FPz. Two tasks (task-clp and task-vd) were recorded in BrainVision format at UniDistance Suisse. The files were organized into BIDS with identifying paths and impedance comments removed and marker timestamps anonymized.",
+  "description": "Raw continuous 63-channel scalp EEG recordings from 14 adult participants performing an implicit semantic versus spatial localization word-processing task, collected at UniDistance Suisse. The data were used in a representational similarity analysis (RSA) study of implicit semantic processing. Each recording spans two experimental runs of 10 blocks each, one spatial localization run and one semantic categorization run. Note: the companion paper reports analyses on 15 participants, but raw recordings for only 14 are deposited here.",
+  "methods_description": "EEG was recorded at 1000 Hz with a 63-channel Brain Products actiCHamp amplifier using BrainVision Recorder 1.21 (DC-280 Hz hardware passband, 50 Hz mains). Each continuous recording contains both a spatial localization run and a semantic categorization run, separated by a second New Segment marker. Written informed consent was obtained from each participant.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,25 +19,24 @@
       "term": "EEG"
     },
     {
+      "term": "electroencephalography"
+    },
+    {
+      "term": "language"
+    },
+    {
       "term": "representational similarity analysis"
     },
     {
-      "term": "semantic processing"
+      "term": "implicit semantic processing"
     },
     {
-      "term": "object categorization"
+      "term": "word processing"
     },
     {
-      "term": "implicit processing"
-    },
-    {
-      "term": "semantic categorization"
-    },
-    {
-      "term": "spatial localization task"
-    },
-    {
-      "term": "visual object perception"
+      "term": "Semantics",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012660"
     }
   ],
   "related_identifiers": [
@@ -60,6 +59,11 @@
       "identifier": "https://nemar.org/dataset/nm001181",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.5281/zenodo.10776597",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
   "resource_type_general": "Dataset",
@@ -68,7 +72,7 @@
     "eeg"
   ],
   "sizes": [
-    "17.93 GB (43 files)"
+    "17.93 GB (72 files)"
   ],
   "formats": [
     ".eeg",
@@ -80,5 +84,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "6e531a1e0315bcbc910903286dfac1c6f6d89e9318a0feadcf8a002ef986ec0b"
+  "source_hash": "221461e297cdb0fe6df32a61f563d3ab74a2ba0b6f17e8bd32cf13f9394233e8"
 }
