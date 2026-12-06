@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Replication Data for: Implicit semantic processing as revealed by RSA applied to EEG",
-  "description": "Raw continuous 63-channel scalp EEG recordings from 14 adult participants performing an implicit semantic versus spatial localization word-processing task, collected at UniDistance Suisse. The data were used in a representational similarity analysis (RSA) study of implicit semantic processing. Each recording spans two experimental runs of 10 blocks each, one spatial localization run and one semantic categorization run. Note: the companion paper reports analyses on 15 participants, but raw recordings for only 14 are deposited here.",
-  "methods_description": "EEG was recorded at 1000 Hz with a 63-channel Brain Products actiCHamp amplifier using BrainVision Recorder 1.21 (DC-280 Hz hardware passband, 50 Hz mains). Each continuous recording contains both a spatial localization run and a semantic categorization run, separated by a second New Segment marker. Written informed consent was obtained from each participant.",
+  "description": "Raw continuous 63-channel scalp EEG recorded at 1000 Hz from 14 adults viewing 100 colour object images spanning 10 semantic categories. Each participant completed two 10-block runs, an explicit semantic categorization task (manmade vs natural) and a spatial localization task. The data support representational similarity analysis of implicit semantic processing and are a BIDS conversion of the Harvard Dataverse replication deposit.",
+  "methods_description": "EEG was recorded with a 63-channel Brain Products actiCHamp amplifier using BrainVision Recorder at 1000 Hz (DC-280 Hz hardware passband). Each continuous recording spans two experimental runs of 10 blocks each, a spatial localization run and a semantic categorization run, separated by a second New Segment marker. Participants gave written informed consent, and the study was approved by the Ethics Committee of UniDistance Suisse.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,24 +19,16 @@
       "term": "EEG"
     },
     {
-      "term": "electroencephalography"
-    },
-    {
-      "term": "language"
-    },
-    {
       "term": "representational similarity analysis"
     },
     {
-      "term": "implicit semantic processing"
+      "term": "semantic processing"
     },
     {
-      "term": "word processing"
+      "term": "object categorization"
     },
     {
-      "term": "Semantics",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012660"
+      "term": "visual perception"
     }
   ],
   "related_identifiers": [
@@ -84,5 +76,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "221461e297cdb0fe6df32a61f563d3ab74a2ba0b6f17e8bd32cf13f9394233e8"
+  "source_hash": "56cdfc8486191375051660ed42d5d7ad2f6863860adbf6b6d4085e31bc72defc"
 }
