@@ -16,5 +16,5 @@
   "MiscChannelCount": 0,
   "TriggerChannelCount": 0,
   "ManufacturersModelName": "actiCHamp / actiCAP slim",
-  "TaskDescription": "Two counterbalanced 10-block visual word presentation runs (one spatial localization task run and one semantic categorization task run, separated by a second BrainVision New Segment marker at ~45-58 min)."
+  "TaskDescription": "Two counterbalanced 10-block runs viewing 100 colour object images (10 semantic categories): one explicit semantic categorization run (manmade vs natural) and one spatial localization run, separated by a second BrainVision New Segment marker at ~45-58 min."
 }

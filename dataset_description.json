@@ -17,7 +17,7 @@
     "https://doi.org/10.1016/j.isci.2024.111149",
     "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/LF5LID"
   ],
-  "Version": "1.0.4",
+  "Version": "1.0.5",
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
   "EthicsApprovals": [
     "The study was approved by the Ethics Committee of the UniDistance Suisse (ref. 2019-11-02). Written informed consent was obtained from each participant."

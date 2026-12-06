@@ -1,3 +1,6 @@
+1.0.5 2026-12-06
+  - Correct stimulus description in README and *_eeg.json TaskDescription to 100 colour object images across 10 semantic categories (semantic categorization run: manmade vs natural; spatial localization run) matching PMC11546129.
+
 1.0.4 2026-12-06
   - Unify upstream vd_/clp_ file prefixes under protocol label task-semanticlocalization across all 14 subjects, replace per-recording *_events.json with truthful root events.json ('not documented upstream' for undocumented trigger codes), clarify vd_0113-S1.avg exclusion, New Segment elapsed offset, complete omitted-file manifest, SourceDatasets Version '1.0', and Zenodo 10776597 cross-reference.
 
