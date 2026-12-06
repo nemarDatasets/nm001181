@@ -16,6 +16,6 @@
     "https://doi.org/10.1016/j.isci.2024.111149",
     "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/LF5LID"
   ],
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
 }
