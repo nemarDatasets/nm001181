@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Replication Data for: Implicit semantic processing as revealed by RSA applied to EEG",
-  "description": "Raw continuous 63-channel scalp EEG recorded at 1000 Hz from 14 adults viewing 100 colour object images spanning 10 semantic categories. Each participant completed two 10-block runs, an explicit semantic categorization task (manmade vs natural) and a spatial localization task. The data support representational similarity analysis of implicit semantic processing and are a BIDS conversion of the Harvard Dataverse replication deposit.",
-  "methods_description": "EEG was recorded with a 63-channel Brain Products actiCHamp amplifier using BrainVision Recorder at 1000 Hz (DC-280 Hz hardware passband). Each continuous recording spans two experimental runs of 10 blocks each, a spatial localization run and a semantic categorization run, separated by a second New Segment marker. Participants gave written informed consent, and the study was approved by the Ethics Committee of UniDistance Suisse.",
+  "description": "Raw continuous 63-channel scalp EEG recorded at 1000 Hz from 14 adults viewing 100 colour object images drawn from 10 semantic categories. Each recording covers two 10-block runs, an explicit semantic categorization task (manmade vs natural) and a spatial localization task. The data support representational similarity analysis of implicit semantic processing.",
+  "methods_description": "EEG was recorded with a 63-channel Brain Products actiCHamp amplifier using BrainVision Recorder at 1000 Hz (DC-280 Hz hardware passband, 50 Hz mains). Each continuous recording spans two experimental runs, a semantic categorization run and a spatial localization run, separated by a second New Segment marker. Participants gave written informed consent, and the study was approved by the ethics committee of UniDistance Suisse.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -76,5 +76,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "56cdfc8486191375051660ed42d5d7ad2f6863860adbf6b6d4085e31bc72defc"
+  "source_hash": "264961d65181ec625a4d3e8f56fb31764d2a3635310058cf28dde96f6fff26f0"
 }
