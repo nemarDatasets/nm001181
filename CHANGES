@@ -1,4 +1,5 @@
 1.0.5 2026-12-06
+  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Correct stimulus description in README and *_eeg.json TaskDescription to 100 colour object images across 10 semantic categories (semantic categorization run: manmade vs natural; spatial localization run) matching PMC11546129.
 
 1.0.4 2026-12-06
