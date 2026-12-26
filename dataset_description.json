@@ -21,5 +21,6 @@
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
   "EthicsApprovals": [
     "The study was approved by the Ethics Committee of the UniDistance Suisse (ref. 2019-11-02). Written informed consent was obtained from each participant."
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001181"
 }
