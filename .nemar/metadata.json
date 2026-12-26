@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Replication Data for: Implicit semantic processing as revealed by RSA applied to EEG",
-  "description": "Raw continuous 63-channel scalp EEG recorded at 1000 Hz from 14 adults viewing 100 colour object images drawn from 10 semantic categories. Each participant completed two 10-block runs, an explicit semantic categorization task (manmade vs natural) and a spatial localization task. The data accompany a study of implicit semantic processing using representational similarity analysis (RSA) applied to EEG. Note: the companion article reports analyses on 15 participants, whereas raw recordings for 14 participants are deposited here.",
-  "methods_description": "EEG was acquired with a 63-channel Brain Products actiCHamp amplifier and BrainVision Recorder at 1000 Hz (DC-280 Hz passband). Each continuous recording spans both experimental runs, a semantic categorization run and a spatial localization run. Each run had 10 blocks of colour object images.",
+  "description": "Raw continuous 63-channel scalp EEG recordings (BrainVision, 1000 Hz) from 14 adult participants viewing 100 colour object images spanning 10 semantic categories. Each recording contains two 10-block runs, an explicit semantic categorization task (manmade vs natural) and a spatial localization task. The data support representational similarity analysis of implicit semantic processing.",
+  "methods_description": "EEG was recorded at 1000 Hz with a 63-channel Brain Products actiCHamp amplifier using BrainVision Recorder 1.21, with a DC-280 Hz hardware passband and 50 Hz mains. Participants viewed object images in two runs of 10 blocks each: a semantic categorization run and a spatial localization run.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -31,9 +31,7 @@
       "term": "object categorization"
     },
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "visual perception"
     }
   ],
   "related_identifiers": [
@@ -81,5 +79,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "d16aaeff59ed0a18bdf43b790c5952fcd35cce30bdaa05e5c89e54c6ef903440"
+  "source_hash": "ef840db09216b847e634777ecd0859485ddf29b9b1ba091e2d8c219841110ce2"
 }
