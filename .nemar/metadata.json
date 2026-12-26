@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "Replication Data for: Implicit semantic processing as revealed by RSA applied to EEG",
-  "description": "Raw continuous 63-channel scalp EEG recordings (BrainVision, 1000 Hz) from 14 adult participants viewing 100 colour object images spanning 10 semantic categories. Each recording contains two 10-block runs, an explicit semantic categorization task (manmade vs natural) and a spatial localization task. The data support representational similarity analysis of implicit semantic processing.",
-  "methods_description": "EEG was recorded at 1000 Hz with a 63-channel Brain Products actiCHamp amplifier using BrainVision Recorder 1.21, with a DC-280 Hz hardware passband and 50 Hz mains. Participants viewed object images in two runs of 10 blocks each: a semantic categorization run and a spatial localization run.",
+  "description": "Raw continuous 63-channel scalp EEG recordings (1000 Hz, BrainVision format) from 14 adults viewing 100 colour object images spanning 10 semantic categories. Each recording contains two 10-block runs, an explicit semantic categorization task (manmade vs natural) and a spatial localization task. The data support representational similarity analysis of implicit semantic processing.",
+  "methods_description": "EEG was recorded at 1000 Hz with a 63-channel Brain Products actiCHamp amplifier using BrainVision Recorder 1.21 (DC-280 Hz hardware passband, 50 Hz mains). Participants viewed colour object images in two 10-block runs, one explicit semantic categorization and one spatial localization. Run order was counterbalanced across participants.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -20,9 +20,6 @@
     },
     {
       "term": "semantic processing"
-    },
-    {
-      "term": "implicit processing"
     },
     {
       "term": "object categorization"
