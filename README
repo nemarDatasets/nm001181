@@ -15,11 +15,11 @@ Total duration across all 14 raw `.eeg` recordings is `21.22 hours` measured dir
 
 - `task-semanticlocalization`: Every continuous BrainVision recording spans both experimental runs of 10 blocks each described in Weber et al. (2024) — one spatial localization task run and one semantic categorization task run, separated by a second `New Segment` marker at ~45–58 minutes (counterbalanced run order per participant is not encoded in the `.vmrk` markers). Upstream filenames use prefix `vd_` for 13 participants (`vd_0110`..`vd_0126`) and `clp_` for `sub-0132` (`clp_0132`), which differs only in filename prefix and shares the identical two-segment, `Stimulus/S  1`, `S  2`, `S  4`, `S  8` marker structure. Because neither the Dataverse record nor the companion paper documents the mapping of numeric trigger codes `S  1`, `S  2`, `S  4`, and `S  8`, those levels are marked `'not documented upstream'` in root `events.json` (`value` holds the sequential MNE event type ID 1–5).
 
-## Participant count and omitted files (`sourcedata/README`)
+## Participant count and omitted files (`upstream Dataverse documentation`)
 
 Participant count: Weber et al. (2024) recruited 19 participants and reported analyses on 15 right-handed participants (ages 19-58 years, 7 females), whereas the Harvard Dataverse LF5LID v1.0 deposit provides raw BrainVision recordings (.eeg/.vhdr/.vmrk) for 14 participants (sub-0110..sub-0126 and sub-0132) without specifying which 15th reported participant's raw .eeg file was not uploaded. No per-subject demographic table is included (`participants.tsv` lists the 14 `sub-*` IDs).
 
-As detailed in `sourcedata/README`, non-raw files in Harvard Dataverse `LF5LID` v1.0 are omitted here: preprocessed/averaged exports (`.mat`, `.set`, `.fdt`, `.erp`, and `.avg`, including `vd_0113-S1.vhdr/.vmrk/.avg`, which is a marker-segmented averaged ERP export for `sub-0113` whose raw recording `vd_0113.eeg` is already deposited), `28` `.csv` files, `artefactSummary` `.txt` logs, and `standard-10-5-cap385.elp`.
+As detailed in `upstream Dataverse documentation`, non-raw files in Harvard Dataverse `LF5LID` v1.0 are omitted here: preprocessed/averaged exports (`.mat`, `.set`, `.fdt`, `.erp`, and `.avg`, including `vd_0113-S1.vhdr/.vmrk/.avg`, which is a marker-segmented averaged ERP export for `sub-0113` whose raw recording `vd_0113.eeg` is already deposited), `28` `.csv` files, `artefactSummary` `.txt` logs, and `standard-10-5-cap385.elp`.
 
 ## Acquisition and anonymization
 
